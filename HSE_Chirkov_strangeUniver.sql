@@ -293,13 +293,13 @@ ORDER BY a.semester_id, p.subject_name;
 
 -- Пример добавления студента в группу
 INSERT INTO students (student_id, full_name, birth_date, phone, email, group_id)
-VALUES (8, 'Громов Никита Олегович', '2006-03-16',
-        '+7 000 100-00-08', 'gromov@example.org', 2)
+VALUES (8, 'Залётный Никита Олегович', '2006-03-16',
+        '+7 000 100-00-08', 'zaletel@gmail.com', 2)
 RETURNING student_id, full_name, group_id;
 
 -- Изменение данных преподса
 UPDATE teachers
-SET email = 'anton.volkov@example.org'
+SET email = 'beruvzuatki@mail.ru'
 WHERE teacher_id = 2
 RETURNING teacher_id, full_name, email;
 
